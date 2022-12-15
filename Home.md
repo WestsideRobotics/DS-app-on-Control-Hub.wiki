@@ -24,13 +24,13 @@ Here we use a popular open-source tool called `scrcpy` (pronounced "screen copy"
 
 <i>These instructions are for a Windows PC or laptop, but other computers are possible.</i>
 
-Step 1: download the .zip file from [**here**](https://github.com/Genymobile/scrcpy#get-the-app).  Just click Windows **Download**.
+Step 1: download the .zip file from [**here**](https://github.com/Genymobile/scrcpy#get-the-app).  Just click Windows: **download**.
 
 Step 2: Un-zip or extract that .zip file, into a folder of your choice.
 
 That's it!
 
-<i>Optional: place the `scrcpy` shortcut (icon) on your computer's desktop.  You will want this again!  Right-click the filename `scrcpy.exe`, choose "Send to..." and "Desktop (create shortcut".</i>
+<i>Optional: place the `scrcpy` shortcut (icon) on your computer's desktop.  You will want this again!  Right-click the filename `scrcpy.exe`, choose "Send to..." and "Desktop (create shortcut)".</i>
 
 ## Connect to Control Hub
 
@@ -40,14 +40,17 @@ Verify that the Control Hub is recognized by the computer, usually with Windows 
 
 Click to run the file `scrcpy.exe`, or click its icon at the computer's Desktop.
 
-This will automatically open the Command Prompt or command-line window, then a new window will display the Control Hub's "screen". 
+This will automatically open the Command Prompt, or command-line window, then a **new window** will display the Control Hub's "screen". 
 
 [[https://github.com/WestsideRobotics/DS-app-on-Control-Hub/wiki/images/040-CH-home-screen.png]]
 
-<i>This is the same screen you would see, by plugging a standalone HDMI monitor directly into the Control Hub.   That's an alternate to using `scrcpy`.</i>
+(If the RC app is open, click the 3-dots menu and Exit.)
+
+Say hello to Android 7 on Control Hub!  This is the same screen you would see, by plugging a standalone HDMI monitor directly into the Control Hub.   That's an alternate to using `scrcpy`.
 
 ## Uninstall DS App
-Now use the computer's mouse or touchpad, noting that a right-click generally serves as an Android "Back" arrow.
+
+You will use the computer's mouse or touchpad, noting that a right-click generally serves as an Android "Back" arrow.
 
 Click the **Settings** icon at lower left, then click **Apps**.
 
@@ -71,7 +74,7 @@ Confirm your choice.
 
 Done!
 
-Right-click a few times (back button) to return to the Control Hub's home screen.
+Right-click anywhere a few times (acts as Back button) to return to the Control Hub's home screen.
 
 Double-click the FTC Robot Controller icon to open the RC app.
 
@@ -85,4 +88,5 @@ All done!
 
 To close the "screen copy", simply click the small **X** at the extreme top right corner.  Unplug the Control Hub's USB-C cable from the computer.
 
-As a bonus, now you have a new way to present and share your Driver Station screen or any other Android content -- on a large monitor, an overhead projector, and even over Zoom!
+As a bonus, you now have a new way to present and share your Driver Station screen or any other Android content -- on a large monitor, an overhead projector, and even over Zoom!  Also handy for screenshots and capturing video.
+
