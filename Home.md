@@ -2,9 +2,11 @@
 # Uninstall DS app from Control Hub
 
 ## Introduction
-This red mark isn't the **<i>very</i>** worst thing to discover at an FTC tournament... but it may increase your heart rate!
+The following red mark isn't the **<i>very</i>** worst thing to discover at an FTC tournament... but it may quicken your pulse!
 
-The Driver Station app is not allowed to be installed on a Robot Controller device, per FTC rule **<RS06> Driver Station App**.
+[[https://github.com/WestsideRobotics/DS-app-on-Control-Hub/wiki/images/010-Self-Inspect-fail.png]]
+
+The Driver Station app is **not allowed** to be installed on a Robot Controller device, per FTC rule **< RS06 > Driver Station App**.
 
 Uninstalling a DS app from an RC phone is easy, with the on-screen Motorola interface.
 
@@ -18,11 +20,11 @@ Why does this matter?  Besides any technical performance effects, that robot wil
 
 ## Install `scrcpy`
 
-Let's use a popular open-source tool called `scrcpy` (pronounced "screen copy").
+Here we use a popular open-source tool called `scrcpy` (pronounced "screen copy").
 
 <i>These instructions are for a Windows PC or laptop, but other computers are possible.</i>
 
-Step 1: download the .zip file from [**here**](https://github.com/Genymobile/scrcpy#get-the-app).
+Step 1: download the .zip file from [**here**](https://github.com/Genymobile/scrcpy#get-the-app).  Just click Windows **Download**.
 
 Step 2: Un-zip or extract that .zip file, into a folder of your choice.
 
@@ -40,12 +42,32 @@ Click to run the file `scrcpy.exe`, or click its icon at the computer's Desktop.
 
 This will automatically open the Command Prompt or command-line window, then a new window will display the Control Hub's "screen". 
 
+[[https://github.com/WestsideRobotics/DS-app-on-Control-Hub/wiki/images/040-CH-home-screen.png]]
+
 <i>This is the same screen you would see, by plugging a standalone HDMI monitor directly into the Control Hub.   That's an alternate to using `scrcpy`.</i>
 
 ## Uninstall DS App
 Now use the computer's mouse or touchpad, noting that a right-click generally serves as an Android "Back" arrow.
 
-At this Uninstall screen, press Enter on the keyboard, don't use a mouse click.
+Click the **Settings** icon at lower left, then click **Apps**.
+
+[[https://github.com/WestsideRobotics/DS-app-on-Control-Hub/wiki/images/050-CH-Settings.png]]
+
+Click on **FTC Driver Station**, the app to be uninstalled.
+
+[[https://github.com/WestsideRobotics/DS-app-on-Control-Hub/wiki/images/060-CH-Apps.png]]
+
+Click **Uninstall**.
+
+[[https://github.com/WestsideRobotics/DS-app-on-Control-Hub/wiki/images/070-CH-DS.png]]
+
+At this Uninstall screen, press **Enter** on the keyboard, don't use a mouse click.
+
+[[https://github.com/WestsideRobotics/DS-app-on-Control-Hub/wiki/images/080-CH-DS-uninstall.png]]
+
+Confirm your choice.
+
+[[https://github.com/WestsideRobotics/DS-app-on-Control-Hub/wiki/images/090-CH-DS-uninstall-confirm.png]]
 
 Done!
 
@@ -55,11 +77,12 @@ Double-click the FTC Robot Controller icon to open the RC app.
 
 At your connected Driver Station device, close and re-open the Self Inspect screen:
 
+[[https://github.com/WestsideRobotics/DS-app-on-Control-Hub/wiki/images/100-Self-Inspect-pass.png]]
 
 All done!
 
 ## Close and Unplug
 
-To close the "screen copy", simply click the X at the extreme top right corner.  Unplug the Control Hub's USB-C cable from the computer.
+To close the "screen copy", simply click the small **X** at the extreme top right corner.  Unplug the Control Hub's USB-C cable from the computer.
 
 As a bonus, now you have a new way to present and share your Driver Station screen or any other Android content -- on a large monitor, an overhead projector, and even over Zoom!
