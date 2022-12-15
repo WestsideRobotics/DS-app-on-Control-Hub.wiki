@@ -21,7 +21,7 @@ Why does this matter?  Besides any technical performance effects, that robot wil
 
 <p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/DS-app-on-Control-Hub/wiki#Uninstall-DS-app-from-Control-Hub]]</i><p>
 
-## Install `scrcpy`
+## Download `scrcpy`
 
 Here we use a popular open-source tool called `scrcpy` (pronounced "screen copy").
 
@@ -89,7 +89,7 @@ At your connected Driver Station device, close and re-open the Self Inspect scre
 
 [[https://github.com/WestsideRobotics/DS-app-on-Control-Hub/wiki/images/100-Self-Inspect-pass.png]]
 
-All done!
+**Mission accomplished!**
 
 <p align="right"><i>[[Return to Top|https://github.com/WestsideRobotics/DS-app-on-Control-Hub/wiki#Uninstall-DS-app-from-Control-Hub]]</i><p>
 
