@@ -1,0 +1,65 @@
+
+# Uninstall DS app from Control Hub
+
+## Introduction
+This red mark isn't the **<i>very</i>** worst thing to discover at an FTC tournament... but it may increase your heart rate!
+
+The Driver Station app is not allowed to be installed on a Robot Controller device, per FTC rule **<RS06> Driver Station App**.
+
+Uninstalling a DS app from an RC phone is easy, with the on-screen Motorola interface.
+
+But what about a Control Hub?  There's no screen!
+
+This article describes one way to uninstall a DS app from a Control Hub.
+
+<i>How did it get there?  The most likely scenario was deploying the FTC Driver Station project from Android Studio to a connected Control Hub.  **Oops!**</i>
+
+Why does this matter?  Besides any technical performance effects, that robot will **fail Field Inspection**, with the Self Inspect screen shown above.
+
+## Install `scrcpy`
+
+Let's use a popular open-source tool called `scrcpy` (pronounced "screen copy").
+
+<i>These instructions are for a Windows PC or laptop, but other computers are possible.</i>
+
+Step 1: download the .zip file from [**here**](https://github.com/Genymobile/scrcpy#get-the-app).
+
+Step 2: Un-zip or extract that .zip file, into a folder of your choice.
+
+That's it!
+
+<i>Optional: place the `scrcpy` shortcut (icon) on your computer's desktop.  You will want this again!  Right-click the filename `scrcpy.exe`, choose "Send to..." and "Desktop (create shortcut".</i>
+
+## Connect to Control Hub
+
+Now use a USB-C cable to plug in the Control Hub to that computer.  The short orange cable from REV Robotics works fine, or use any longer USB-C (data) cable.
+
+Verify that the Control Hub is recognized by the computer, usually with Windows Explorer.  (This exercise does not use the REV Hardware Client.)
+
+Click to run the file `scrcpy.exe`, or click its icon at the computer's Desktop.
+
+This will automatically open the Command Prompt or command-line window, then a new window will display the Control Hub's "screen". 
+
+<i>This is the same screen you would see, by plugging a standalone HDMI monitor directly into the Control Hub.   That's an alternate to using `scrcpy`.</i>
+
+## Uninstall DS App
+Now use the computer's mouse or touchpad, noting that a right-click generally serves as an Android "Back" arrow.
+
+At this Uninstall screen, press Enter on the keyboard, don't use a mouse click.
+
+Done!
+
+Right-click a few times (back button) to return to the Control Hub's home screen.
+
+Double-click the FTC Robot Controller icon to open the RC app.
+
+At your connected Driver Station device, close and re-open the Self Inspect screen:
+
+
+All done!
+
+## Close and Unplug
+
+To close the "screen copy", simply click the X at the extreme top right corner.  Unplug the Control Hub's USB-C cable from the computer.
+
+As a bonus, now you have a new way to present and share your Driver Station screen or any other Android content -- on a large monitor, an overhead projector, and even over Zoom!
