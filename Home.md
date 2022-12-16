@@ -29,7 +29,7 @@ Here we use a popular open-source tool called `scrcpy` (pronounced "screen copy"
 
 Step 1: download the .zip file from [**here**](https://github.com/Genymobile/scrcpy#get-the-app).  Just click Windows: **download**.
 
-Step 2: Un-zip or extract that .zip file, into a folder of your choice.
+Step 2: Un-zip or Extract that .zip file, into a folder of your choice.
 
 That's it!  No pre-installation is needed.
 
@@ -39,17 +39,19 @@ That's it!  No pre-installation is needed.
 
 ## Connect to Control Hub
 
-Now use a USB-C cable to plug in the Control Hub to that computer.  The short orange cable from REV Robotics works fine, or use any longer USB-C (data) cable.
+Now connect that computer to the USB-C port of the (powered-on) Control Hub.  Use the short orange USB-C cable from REV Robotics, or any longer USB-C (data) cable.
 
-Verify that the Control Hub is recognized by the computer, usually with Windows Explorer.  (This exercise does not use the REV Hardware Client.)
+The computer will automatically recognize the Control Hub, usually indicated by a series of Windows pop-ups, or you can verify with Windows Explorer.  (This exercise does not use the REV Hardware Client.)
 
-Click to run the file `scrcpy.exe`, or click its icon at the computer's Desktop.
+Click to run the file **`scrcpy.exe`**, or click its icon at the computer's Desktop.
 
-This will automatically open the Command Prompt, or command-line window, then a **new window** will display the Control Hub's "screen". 
+This will open the Command Prompt, or command-line window, where a few instructions will run automatically.  You don't need to do anything there.
+
+Then a **new window** will display the Control Hub's "screen".  If the FTC Robot Controller app is open, click the 3-dots menu and Exit.
+
 
 [[https://github.com/WestsideRobotics/DS-app-on-Control-Hub/wiki/images/040-CH-home-screen.png]]
 
-(If the RC app is open, click the 3-dots menu and Exit.)
 
 Say hello to Android 7 on Control Hub!  This is the same screen you would see, by plugging a standalone HDMI monitor directly into the Control Hub.   That's an alternate to using `scrcpy`.
 
